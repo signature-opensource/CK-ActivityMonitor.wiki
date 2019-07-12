@@ -16,7 +16,7 @@ Install-Package CK.Monitoring
 
 ## Configure the `ActivityMonitor` output
 
-With `CK.Monitoring, the `ActivityMonitor` output needs to be configured at the start of your application or website:
+With `CK.Monitoring`, the `ActivityMonitor` output needs to be configured at the start of your application or website:
 
 ```csharp
 using CK.Core;
